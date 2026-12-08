@@ -83,7 +83,7 @@ Tokom treniranja nad velikim skupovima tekstualnih i kodnih podataka, LLM uči s
 # Zaključak
 > TODO
 # Reference
-[ilustracijaUvodna]: https://github.com/ristovski311/Tutorial_NSI/blob/blob/ilustracije/uvodnaIlustracija.png
-[ilustracijaLLM]: https://github.com/ristovski311/Tutorial_NSI/blob/blob/ilustracije/LLM.png
+[ilustracijaUvodna]: https://github.com/ristovski311/Tutorial_NSI/blob/ilustracije/uvodnaIlustracija.png
+[ilustracijaLLM]: https://github.com/ristovski311/Tutorial_NSI/blob/ilustracije/LLM.png
 
 [ibm]:  https://www.ibm.com/think/topics/large-language-models
